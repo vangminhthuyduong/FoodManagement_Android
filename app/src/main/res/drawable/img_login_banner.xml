@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="180dp"
+    android:height="100dp"
+    android:viewportWidth="360"
+    android:viewportHeight="200">
+    <!-- Wooden table background -->
+    <path
+        android:fillColor="#D8C3A5"
+        android:pathData="M0,0h360v200H0z"/>
+    <path
+        android:fillColor="#C6B092"
+        android:pathData="M0,40h360v10H0z M0,90h360v8H0z M0,150h360v12H0z"/>
+    <!-- Cutting board / Basket -->
+    <path
+        android:fillColor="#EAE0D5"
+        android:pathData="M20,20h220v160H20z" />
+    <!-- Basket for garlic/ginger -->
+    <path
+        android:fillColor="#B8977E"
+        android:pathData="M240,70c0,0 20,-20 50,-20s50,20 50,20 -10,70 -50,70 -50,-70z"/>
+    <!-- Garlic / Ginger -->
+    <path
+        android:fillColor="#F4F1DE"
+        android:pathData="M270,100c-8,-8 -5,-20 5,-20 10,0 15,12 5,20z"/>
+    <path
+        android:fillColor="#E07A5F"
+        android:pathData="M180,110c0,-12 18,-18 24,-6 6,12 -12,24 -24,6z M210,135c0,-10 15,-15 20,-5 5,10 -10,20 -20,5z M160,140c0,-11 16,-16 22,-5 6,11 -11,21 -22,5z"/>
+    <!-- Fresh Green Morning Glory / Vegetables -->
+    <path
+        android:fillColor="#2A7850"
+        android:pathData="M50,150 C30,100 60,40 120,30 C110,70 140,110 160,130 C120,150 80,160 50,150 z"/>
+    <path
+        android:fillColor="#3A9D6A"
+        android:pathData="M70,140 C50,90 80,50 130,40 C120,80 150,110 170,120 C130,140 100,150 70,140 z"/>
+    <path
+        android:fillColor="#1F5A3C"
+        android:pathData="M40,160 C20,110 50,70 100,50 C100,90 120,120 140,140 C100,150 70,165 40,160 z"/>
+    <!-- Limes in bowl -->
+    <path
+        android:fillColor="#DDA15E"
+        android:pathData="M170,25c0,0 15,-15 35,-15s35,15 35,15 -10,35 -35,35 -35,-35 -35,-35z"/>
+    <path
+        android:fillColor="#606C38"
+        android:pathData="M190,22a8,8 0 1,0 0,16 8,8 0 1,0 0,-16z M210,28a8,8 0 1,0 0,16 8,8 0 1,0 0,-16z"/>
+    <!-- Fish Sauce bottle -->
+    <path
+        android:fillColor="#2B2D42"
+        android:pathData="M290,10h25v60h-25z"/>
+    <path
+        android:fillColor="#D4A373"
+        android:pathData="M293,25h19v30h-19z"/>
+</vector>

@@ -1,0 +1,332 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/rootRegister"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_main"
+    android:padding="16dp">
+
+    <!-- Fixed Bottom Actions Area (Landscape) -->
+    <RelativeLayout
+        android:id="@+id/layoutBottomActions"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:paddingTop="6dp">
+
+        <View
+            android:id="@+id/viewButtonSpacer"
+            android:layout_width="12dp"
+            android:layout_height="1dp"
+            android:layout_centerHorizontal="true" />
+
+        <!-- Primary Action Button: Tạo tài khoản -->
+        <Button
+            android:id="@+id/btnCreateAccount"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_alignParentStart="true"
+            android:layout_toStartOf="@id/viewButtonSpacer"
+            android:background="@drawable/bg_button_primary"
+            app:backgroundTint="@null"
+            android:text="@string/btn_create_account"
+            android:textColor="@color/white"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:textAllCaps="false" />
+
+        <!-- Secondary Action Button: Đã có tài khoản? Đăng nhập -->
+        <Button
+            android:id="@+id/btnLoginRedirect"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_alignParentEnd="true"
+            android:layout_toEndOf="@id/viewButtonSpacer"
+            android:background="@drawable/bg_button_secondary"
+            app:backgroundTint="@null"
+            android:text="@string/btn_login_prompt"
+            android:textColor="@color/primary_green"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:textAllCaps="false" />
+
+        <!-- Footer Sync Note -->
+        <TextView
+            android:id="@+id/tvFooterNote"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/btnCreateAccount"
+            android:layout_marginTop="6dp"
+            android:gravity="center"
+            android:text="@string/register_footer_note"
+            android:textColor="@color/text_secondary"
+            android:textSize="11sp" />
+    </RelativeLayout>
+
+    <!-- Scrollable Content Area above bottom buttons -->
+    <ScrollView
+        android:id="@+id/scrollViewRegister"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_above="@id/layoutBottomActions"
+        android:layout_alignParentTop="true"
+        android:fillViewport="true"
+        android:scrollbars="none">
+
+        <!-- Single Flat RelativeLayout: Left column & Right column items -->
+        <RelativeLayout
+            android:id="@+id/containerContent"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingBottom="12dp">
+
+            <!-- Left Column Container: Back arrow, Title, Subtitle, Info Card -->
+            <LinearLayout
+                android:id="@+id/containerLandscapeLeft"
+                android:layout_width="280dp"
+                android:layout_height="wrap_content"
+                android:layout_alignParentStart="true"
+                android:layout_alignParentTop="true"
+                android:orientation="vertical">
+
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <ImageView
+                        android:id="@+id/btnBack"
+                        android:layout_width="28dp"
+                        android:layout_height="28dp"
+                        android:layout_alignParentStart="true"
+                        android:layout_centerVertical="true"
+                        android:clickable="true"
+                        android:focusable="true"
+                        android:src="@drawable/ic_arrow_back"
+                        android:contentDescription="@string/cd_back" />
+
+                    <TextView
+                        android:id="@+id/tvRegisterTitle"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_toEndOf="@id/btnBack"
+                        android:layout_marginStart="8dp"
+                        android:text="@string/register_title"
+                        android:textColor="@color/text_dark"
+                        android:textSize="24sp"
+                        android:textStyle="bold" />
+                </RelativeLayout>
+
+                <TextView
+                    android:id="@+id/tvRegisterSubtitle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:layout_marginStart="36dp"
+                    android:text="@string/register_subtitle"
+                    android:textColor="@color/text_secondary"
+                    android:textSize="12sp" />
+
+                <!-- Green Info Card -->
+                <LinearLayout
+                    android:id="@+id/containerInfoCard"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:background="@drawable/bg_card_light_green"
+                    android:orientation="vertical"
+                    android:padding="12dp">
+
+                    <TextView
+                        android:id="@+id/tvCardInfoTitle"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/card_info_title"
+                        android:textColor="@color/primary_green"
+                        android:textSize="13sp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:id="@+id/tvCardInfoDesc"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="2dp"
+                        android:text="@string/card_info_desc"
+                        android:textColor="@color/text_dark"
+                        android:textSize="12sp" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Right Column: Input Fields (Flat in RelativeLayout) -->
+
+            <!-- Field 1: Họ và tên -->
+            <EditText
+                android:id="@+id/edtFullName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_alignParentTop="true"
+                android:layout_toEndOf="@id/containerLandscapeLeft"
+                android:layout_marginStart="20dp"
+                android:minHeight="52dp"
+                android:background="@drawable/bg_input"
+                android:paddingStart="14dp"
+                android:paddingTop="20dp"
+                android:paddingEnd="14dp"
+                android:paddingBottom="6dp"
+                android:hint="@string/sample_full_name"
+                android:autofillHints="personName"
+                android:inputType="textPersonName"
+                android:textColor="@color/text_dark"
+                android:textColorHint="@color/text_secondary"
+                android:textSize="14sp" />
+
+            <TextView
+                android:id="@+id/tvFullNameLabel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignTop="@id/edtFullName"
+                android:layout_alignStart="@id/edtFullName"
+                android:layout_marginTop="6dp"
+                android:layout_marginStart="14dp"
+                android:elevation="2dp"
+                android:text="@string/label_full_name"
+                android:textColor="@color/text_dark"
+                android:textSize="11sp"
+                android:textStyle="bold" />
+
+            <!-- Field 2: Email hoặc số điện thoại -->
+            <EditText
+                android:id="@+id/edtEmail"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/edtFullName"
+                android:layout_alignStart="@id/edtFullName"
+                android:layout_marginTop="10dp"
+                android:minHeight="52dp"
+                android:background="@drawable/bg_input"
+                android:paddingStart="14dp"
+                android:paddingTop="20dp"
+                android:paddingEnd="14dp"
+                android:paddingBottom="6dp"
+                android:hint="@string/hint_email_phone"
+                android:autofillHints="emailAddress"
+                android:inputType="textEmailAddress"
+                android:textColor="@color/text_dark"
+                android:textColorHint="@color/text_secondary"
+                android:textSize="14sp" />
+
+            <TextView
+                android:id="@+id/tvEmailLabel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignTop="@id/edtEmail"
+                android:layout_alignStart="@id/edtEmail"
+                android:layout_marginTop="6dp"
+                android:layout_marginStart="14dp"
+                android:elevation="2dp"
+                android:text="@string/label_email_phone"
+                android:textColor="@color/text_dark"
+                android:textSize="11sp"
+                android:textStyle="bold" />
+
+            <!-- Field 3: Mật khẩu -->
+            <EditText
+                android:id="@+id/edtPassword"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/edtEmail"
+                android:layout_alignStart="@id/edtEmail"
+                android:layout_marginTop="10dp"
+                android:minHeight="64dp"
+                android:background="@drawable/bg_input"
+                android:paddingStart="14dp"
+                android:paddingTop="20dp"
+                android:paddingEnd="14dp"
+                android:paddingBottom="18dp"
+                android:hint="@string/hint_password"
+                android:autofillHints="password"
+                android:inputType="textPassword"
+                android:textColor="@color/text_dark"
+                android:textColorHint="@color/text_secondary"
+                android:textSize="14sp" />
+
+            <TextView
+                android:id="@+id/tvPasswordLabel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignTop="@id/edtPassword"
+                android:layout_alignStart="@id/edtPassword"
+                android:layout_marginTop="6dp"
+                android:layout_marginStart="14dp"
+                android:elevation="2dp"
+                android:text="@string/label_password"
+                android:textColor="@color/text_dark"
+                android:textSize="11sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvPasswordNote"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignBottom="@id/edtPassword"
+                android:layout_alignStart="@id/edtPassword"
+                android:layout_marginBottom="4dp"
+                android:layout_marginStart="14dp"
+                android:elevation="2dp"
+                android:text="@string/password_requirement_note"
+                android:textColor="@color/text_secondary"
+                android:textSize="11sp" />
+
+            <!-- Field 4: Xác nhận mật khẩu -->
+            <EditText
+                android:id="@+id/edtConfirmPassword"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/edtPassword"
+                android:layout_alignStart="@id/edtPassword"
+                android:layout_marginTop="10dp"
+                android:minHeight="52dp"
+                android:background="@drawable/bg_input"
+                android:paddingStart="14dp"
+                android:paddingTop="20dp"
+                android:paddingEnd="14dp"
+                android:paddingBottom="6dp"
+                android:hint="@string/hint_password"
+                android:autofillHints="password"
+                android:inputType="textPassword"
+                android:textColor="@color/text_dark"
+                android:textColorHint="@color/text_secondary"
+                android:textSize="14sp" />
+
+            <TextView
+                android:id="@+id/tvConfirmPasswordLabel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignTop="@id/edtConfirmPassword"
+                android:layout_alignStart="@id/edtConfirmPassword"
+                android:layout_marginTop="6dp"
+                android:layout_marginStart="14dp"
+                android:elevation="2dp"
+                android:text="@string/label_confirm_password"
+                android:textColor="@color/text_dark"
+                android:textSize="11sp"
+                android:textStyle="bold" />
+
+            <!-- CheckBox: Điều khoản sử dụng -->
+            <CheckBox
+                android:id="@+id/cbTerms"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/edtConfirmPassword"
+                android:layout_alignStart="@id/edtConfirmPassword"
+                android:layout_marginTop="6dp"
+                android:checked="true"
+                android:buttonTint="@color/primary_green"
+                android:text="@string/label_agree_terms"
+                android:textColor="@color/text_dark"
+                android:textSize="12sp" />
+
+        </RelativeLayout>
+    </ScrollView>
+
+</RelativeLayout>

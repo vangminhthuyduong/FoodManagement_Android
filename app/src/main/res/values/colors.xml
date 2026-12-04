@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Colors -->
+    <color name="primary_green">#2A7850</color>
+    <color name="primary_green_dark">#1F5A3C</color>
+    <color name="light_green">#E8F2E6</color>
+
+    <!-- Text Colors -->
+    <color name="text_dark">#214433</color>
+    <color name="text_secondary">#7E8C84</color>
+    <color name="text_white">#FFFFFF</color>
+
+    <!-- Background & Borders -->
+    <color name="bg_main">#F8F8F4</color>
+    <color name="border_color">#E6E6E0</color>
+    <color name="card_bg">#FFFFFF</color>
+
+    <!-- Status Colors -->
+    <color name="warning_bg">#FFF1D1</color>
+    <color name="warning_text">#A8650A</color>
+    <color name="error_bg">#FFEFE9</color>
+    <color name="error_text">#B73D2F</color>
+    <color name="btn_danger">#B73D2F</color>
+
+    <!-- Basic Colors -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="transparent">#00000000</color>
+</resources>

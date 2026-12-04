@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <!-- Vùng hiển thị kết quả -->
+    <TextView
+        android:id="@+id/txtStatus"
+        android:layout_width="match_parent"
+        android:layout_height="120dp"
+        android:background="#E0E0E0"
+        android:gravity="center"
+        android:text="Kết quả phép tính sẽ hiển thị ở đây"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+    <!-- Nút Load tác vụ nặng (minh họa chống đơ giao diện) -->
+    <Button
+        android:id="@+id/btnLoad"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:text="Load (Tải tài nguyên nặng)"
+        android:textSize="16sp" />
+
+    <!-- 2 ô nhập số và Nút Add -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:gravity="center"
+        android:orientation="horizontal">
+
+        <EditText
+            android:id="@+id/edtNum1"
+            android:layout_width="100dp"
+            android:layout_height="wrap_content"
+            android:hint="Số thứ 1"
+            android:inputType="numberSigned|numberDecimal"
+            android:gravity="center"
+            android:textSize="16sp" />
+
+        <EditText
+            android:id="@+id/edtNum2"
+            android:layout_width="100dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:hint="Số thứ 2"
+            android:inputType="numberSigned|numberDecimal"
+            android:gravity="center"
+            android:textSize="16sp" />
+
+        <Button
+            android:id="@+id/btnAdd"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:text="Add"
+            android:textSize="16sp" />
+    </LinearLayout>
+
+</LinearLayout>
